@@ -8,4 +8,15 @@
     <UseWPF>true</UseWPF>
   </PropertyGroup>
 
+  <ItemGroup>
+    <None Remove="Screenshot 2026-02-14 132557.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Images\default_cover.png" />
+    <Resource Include="Screenshot 2026-02-14 132557.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+  </ItemGroup>
+
 </Project>
